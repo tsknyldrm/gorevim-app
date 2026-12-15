@@ -1,0 +1,2 @@
+# gorevim-app
+Görevim Uygulaması
